@@ -31,6 +31,7 @@ submitting group, and say "your records"; they are not interchangeable with the 
 | `single_prjna945449.txt` | `SRR25828922` | NIAID | **sent 2026-11-07** |
 | `single_prjna945449_followup.txt` | `SRR25828924`, `SRR25828932` | NIAID | **draft, not sent** — a second letter to the same group |
 | `single_prjna662158.txt` | `SRR12605656` | University of Chinese Academy of Sciences | **draft, not sent** |
+| `single_prjeb59403.txt` | `ERR11807265` | Robert Koch Institut | **draft, not sent** — written after ENA's reply, below |
 
 `SRR24420454` (PRJNA966239) gets no message: its library holds a third of a *Brucella* genome at 0.5× and
 nothing else, so there is nothing to report beyond insufficient depth.
@@ -46,6 +47,23 @@ than assuming the recipient knows it.
 * **ENA** (ERR/SAMEA records): no third-party error channel. The routes are the
   [support form](https://www.ebi.ac.uk/ena/browser/support) and the ELIXIR Clearinghouse, which exists for
   third-party curation of records one did not submit.
+
+## ENA's reply: corrections go through the submitters
+
+ENA answered the two `archive_ena_*` letters (received by 2026-12-01): they will not change the organism
+of a record on a third party's word, and the letters have to go to the submitters of the wrongly named
+records. So for ENA the per-submitter letters are the route that can actually produce a correction, and
+the archive letters stand as a record of the report.
+
+Every ENA record in those two letters already had a submitter letter sent on 2026-11-07 except one:
+`SAMEA114240991` (`ERR11807265`, PRJEB59403), which was resolved after the first message and went only to
+ENA. `single_prjeb59403.txt` is its submitter letter, to the Robert Koch Institut. With it, every
+wrongly named ENA record has been, or is about to be, put to its submitter:
+
+* PRJEB30030, 11 BioSamples: `prjeb30030_2026-11.txt`
+* PRJEB4782, 3 BioSamples and 10 runs: `prjeb4782_2026-11.txt`
+* PRJEB22377, `ERR3218177`: `single_prjeb22377.txt`
+* PRJEB59403, `ERR11807265`: `single_prjeb59403.txt`
 
 ## Two messages that are not what they look like
 

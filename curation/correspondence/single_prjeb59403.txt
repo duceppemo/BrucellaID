@@ -1,0 +1,57 @@
+Subject: ERR11807265 (PRJEB59403) - a Brucella anthropi isolate from hospital sewage
+         that types as Brucella intermedia
+
+Dear colleagues,
+
+We maintain a species-identification tool for the Brucella clade and have been
+validating it against every public read set deposited under that genus. One isolate
+from your study of carbapenemase-producing bacteria in wastewater came up. The short
+version is that its species name looks wrong, and nothing about the sequencing does.
+
+    run          BioSample        sample   deposited      the sequence says
+    ERR11807265  SAMEA114240991   475-20   B. anthropi    B. intermedia
+
+Some context first. The 2020 taxonomy moved the genus Ochrobactrum into Brucella, so
+B. anthropi is the former Ochrobactrum anthropi, and B. intermedia the former
+O. intermedium. An isolate of the group is easily labelled anthropi, its best-known
+species, and the two are not easy to tell apart without a genome.
+
+We assembled the reads with SKESA, to 4.95 Mb, and compared the assembly by average
+nucleotide identity (fastANI) with the type strain of every named species of the
+former Ochrobactrum group:
+
+    type strain                     ANI
+    B. ciceri DSM 22292             99.61%
+    B. intermedia CIP 105838        98.31%
+    B. anthropi ATCC 49188          under 88%
+
+The B. anthropi type strain is far under the 95% that is the usual boundary for a
+species, so this is not a near miss on the deposited name. The isolate clears 95%
+against both B. ciceri and B. intermedia.
+
+Why we propose B. intermedia although your isolate is nearer the B. ciceri type
+strain. The two type strains are 98.26% ANI to each other, so by the same criterion
+they are one species, and B. intermedia (Velasco et al. 1998) is the senior name over
+B. ciceri (Imran et al. 2010). Nobody has formally published that synonymy; it is our
+reading of the type strains. If you would rather follow the taxonomy as it stands,
+which keeps the two separate, B. ciceri is the closer name. Either is defensible.
+B. anthropi is not.
+
+Nothing here touches the rest of your project, or the VIM-4 finding, and I am not
+suggesting any of it needs revisiting.
+
+We reported this record to the ENA curation team on 2026-11-07. They replied that a
+correction has to come from the submitter, which is why I am writing to you. As the
+submitting account you can change the organism of SAMEA114240991 yourselves, through
+the Webin submission portal or by contacting ENA support from that account, quoting
+the accession, the current name and the proposed one.
+
+If you disagree with the reading I would genuinely like to know. The isolate outranks
+the sequence, and the sequence outranks our reading of it.
+
+The evidence is public at https://github.com/duceppemo/BrucellaID under curation/,
+including the per-type-strain figures above. Happy to send the assembly.
+
+Marc-Olivier Duceppe
+Canadian Food Inspection Agency
+marc-olivier.duceppe@inspection.gc.ca

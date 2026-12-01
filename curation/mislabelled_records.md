@@ -324,15 +324,17 @@ Drafts and sent messages live in [`correspondence/`](correspondence/), which spl
 routes: the `archive_*` letters to the curation teams, which between them cover every record below, and
 the per-submitter letters, which reach the submitting group directly for the records where that is worth
 doing. **Both routes have now been used**, so every record below has been reported at least once and
-most of them twice. Nothing here is awaiting a message; it is awaiting replies.
+most of them twice. ENA has since replied that only the submitters can correct its records, so for ENA
+records the per-submitter letters are the ones that count; `SAMEA114240991` was the one ENA record
+without such a letter, and its letter is drafted, not yet sent.
 
 | Records | Reported to | Date | Outcome |
 | --- | --- | --- | --- |
 | 5 assemblies: `GCA_036881765.1`, `GCA_000661995.2`, `GCA_000163135.1`, `GCA_059995225.1`, `GCA_049065255.1` | GenBank | 2026-11-07 | **sent**, awaiting reply |
-| 13 BioSamples to change, 11 to annotate, 1 flagged as a mixture | the ENA curation team | 2026-11-07 | **sent**, awaiting reply |
+| 13 BioSamples to change, 11 to annotate, 1 flagged as a mixture | the ENA curation team | 2026-11-07 | **replied** (by 2026-12-01): ENA will not change the records itself; the correction has to come from each submitter |
 | 5 BioSamples to change, 10 to annotate, 3 marked as needing no action | the NCBI BioSample team | 2026-11-07 | **sent**, awaiting reply |
 | `SAMN07581394` and `SAMN13812480`, resolved by type-strain ANI after the first message | the NCBI BioSample team | 2026-11-07 | **sent**, awaiting reply |
-| `SAMEA114240991`, same | the ENA curation team | 2026-11-07 | **sent**, awaiting reply |
+| `SAMEA114240991`, same | the ENA curation team | 2026-11-07 | **replied**, as above. It had no submitter letter, so one is drafted: `correspondence/single_prjeb59403.txt`, to the Robert Koch Institut, **not sent** |
 | 11 BioSamples of PRJEB30030 | the study's submitters | 2026-11-07 | **sent**, awaiting reply |
 | 3 BioSamples of PRJEB4782, plus 10 runs that hold no *Brucella* | the study's submitters | 2026-11-07 | **sent**, awaiting reply |
 | `GCA_000662015.2` | GenBank | earlier, separately | already reported before this work; the 2026-11-07 message supplies its swap partner |
