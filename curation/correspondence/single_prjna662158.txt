@@ -1,0 +1,64 @@
+Subject: SRR12605656 (PRJNA662158) - a Brucella haematophila isolate that types as
+         Ochrobactrum teleogrylli
+
+Dear colleagues,
+
+We maintain a species-identification tool for the Brucella clade and have been
+validating it against every public read set deposited under that genus. One isolate
+from your PSB genome data project came up. The short version is that its species name
+looks wrong, and nothing about the sequencing does.
+
+    run          BioSample       strain   deposited               the sequence says
+    SRR12605656  SAMN16077189    FP12     Brucella haematophila   Ochrobactrum teleogrylli
+
+Some context first. The 2020 taxonomy moved the genus Ochrobactrum into Brucella, so
+B. haematophila is the former Ochrobactrum haematophilum. Several Ochrobactrum species
+were described after that move, and two of them, O. teleogrylli and O. soli, have no
+Brucella name at all; NCBI files them under Ochrobactrum (taxon 2479765 for
+O. teleogrylli). That is how an isolate of one of them can end up labelled as a
+Brucella species: the nearest name the Brucella side offers is not its own.
+
+We assembled the reads with SKESA, to 4.90 Mb in 75 contigs, and compared the assembly
+by average nucleotide identity (fastANI) with the type strain of each candidate
+species, in both directions:
+
+    type strain                                   ANI      the other way
+    O. teleogrylli CGMCC 1.13984                  97.99%   97.99%
+    O. teleogrylli LCB8 (same strain)             97.97%   97.99%
+    O. soli BO-7                                  97.87%   97.88%
+    B. haematophila CCUG 38531                    89.90%   89.81%
+    B. haematophila CIP 109452, two deposits      89.86%   89.75%
+                                                  89.94%   89.79%
+
+Every deposit of the B. haematophila type strain sits near 90%, well under the 95%
+that is the usual boundary for a species, so this is not a near miss on the deposited
+name. The isolate clears 95% against both O. teleogrylli and O. soli.
+
+Why we propose O. teleogrylli rather than O. soli. The two type strains are 98.16% ANI
+to each other, so by the same criterion they are one species, and O. teleogrylli
+(Hu et al., IJSEM 2020) was validly published before O. soli (effectively published in
+2020, validated in 2024), which gives it priority. I should be clear that nobody has
+published that synonymy; it is our reading of the type strains. Your isolate is about
+equally close to both, so either name would be defensible, but neither is
+B. haematophila.
+
+One caveat on the evidence. This species is diverse, and FP12 sits towards its edge:
+no genome NCBI files under Ochrobactrum is closer to it than 98%. That is well inside
+the species, but it is why a distance-based reading could not name the isolate until
+we compared it with the type strains directly.
+
+Nothing here touches the rest of your project, and I am not suggesting any of it needs
+revisiting. If you would like the record corrected, BioSample organism changes are
+handled by NCBI at biosamplehelp@ncbi.nlm.nih.gov, quoting SAMN16077189, the current
+name and the proposed one. We are writing to them about it as well, so they may
+contact you; we are glad to send them anything further.
+
+If you disagree with the reading I would genuinely like to know. The isolate outranks
+the sequence, and the sequence outranks our reading of it.
+
+The evidence is public at https://github.com/duceppemo/BrucellaID under curation/,
+including the per-type-strain figures above. Happy to send the assembly.
+
+Marc-Olivier Duceppe
+Canadian Food Inspection Agency
+marc-olivier.duceppe@inspection.gc.ca

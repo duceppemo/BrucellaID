@@ -262,7 +262,8 @@ BrucellaID could not place the sample because the extended set has no suitable r
   from the type strains of *Ochrobactrum teleogrylli* and *O. soli*, a species NCBI files outside genus
   *Brucella*. The set held it only as *Brucella* sp. and now carries it under its name, so all three are
   reported as *Ochrobactrum teleogrylli*. See
-  [`unnamed_lineages.md`](unnamed_lineages.md). Status: to report; nothing has been sent. They barely
+  [`unnamed_lineages.md`](unnamed_lineages.md). Status: to report. Letters are drafted in
+  [`correspondence/`](correspondence/README.md) and have not been sent. They barely
   moved when the copy threshold was re-derived because the distance is real: the species' own members
   are 97.6–99.5% ANI apart.
 * `SRR31481153`, submitted as *B. inopinata*, reported as *Brucella* sp. at 0.00043 with 982 of 1000

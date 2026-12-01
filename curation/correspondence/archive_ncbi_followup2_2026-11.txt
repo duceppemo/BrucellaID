@@ -1,0 +1,60 @@
+Subject: Second follow-up to our third-party curation request: three Brucella
+         BioSamples that are Ochrobactrum teleogrylli, resolved by ANI to the type strain
+
+To the NCBI BioSample team,
+
+This adds three records to the requests we sent on 2026-11-07. They were in that
+message's scope but were left out of it, because at the time we could not name their
+species: they are far from every genome labelled with a named Brucella species, so a
+distance-based reading was not enough. We have since resolved them by average
+nucleotide identity to the type strains, and all three are mislabelled.
+
+  BioSample      run           project      deposited               proposed
+  SAMN16077189   SRR12605656   PRJNA662158  Brucella haematophila   Ochrobactrum teleogrylli
+  SAMN33797214   SRR25828924   PRJNA945449  Brucella anthropi       Ochrobactrum teleogrylli
+  SAMN33797175   SRR25828932   PRJNA945449  Brucella anthropi       Ochrobactrum teleogrylli
+
+  The proposed name is NCBI's own taxon 2479765, Ochrobactrum teleogrylli. No Brucella
+  combination of it has been published.
+
+Each library was assembled with SKESA (4.90, 5.17 and 5.43 Mb) and compared with fastANI
+in both directions:
+
+  SAMN16077189   89.8-89.9% to all three deposits of the B. haematophila type strain
+                 (CCUG 38531, CIP 109452 twice). 97.99% to the O. teleogrylli type
+                 strain CGMCC 1.13984, and 97.87% to the O. soli type strain BO-7.
+
+  SAMN33797214   82.9-83.1% to all three deposits of the B. anthropi type strain
+                 (ATCC 49188 twice, NCTC 12168). 98.14% to the O. teleogrylli type,
+                 99.05% to the O. soli type.
+
+  SAMN33797175   83.0-83.2% to the same three B. anthropi deposits. 98.14-98.20% to
+                 the O. teleogrylli type, 98.95% to the O. soli type.
+
+So in each case the deposited species is 5 to 12 points under the 95% boundary, and
+the isolate clears it against both O. teleogrylli and O. soli.
+
+THE CHOICE BETWEEN O. TELEOGRYLLI AND O. SOLI
+
+NCBI holds these as two species (2479765 and 2448455). Their type strains are 98.16%
+ANI to each other, so by the usual criterion they are one, and O. teleogrylli
+(Hu et al., IJSEM 2020) was validly published before O. soli (validated in 2024,
+Validation List no. 216), which gives it priority. That is the reasoning we applied to
+B. intermedia over B. ciceri in our first follow-up, and it is why we propose
+O. teleogrylli for all three. Nobody has published this synonymy; it is our reading.
+
+If NCBI prefers to keep the two species separate, the nearest-type-strain reading is
+O. soli for SAMN33797214 and SAMN33797175 (99.0% against 98.1%), and is too close to
+call for SAMN16077189 (97.99% against 97.87%). Either way, none of the three is the
+species on its label.
+
+We have written to both submitting groups, the University of Chinese Academy of
+Sciences (PRJNA662158) and NIAID (PRJNA945449), with the same evidence and with your
+address as the route for a correction.
+
+Every per-record verdict and the full two-way ANI table are public at
+https://github.com/duceppemo/BrucellaID under curation/.
+
+Marc-Olivier Duceppe
+Canadian Food Inspection Agency
+marc-olivier.duceppe@inspection.gc.ca

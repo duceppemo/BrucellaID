@@ -15,6 +15,7 @@ submitting group, and say "your records"; they are not interchangeable with the 
 | `archive_ncbi_2026-11.txt` | 5 BioSamples to change, 10 to annotate, 3 explicitly needing no action | **sent 2026-11-07** to `biosamplehelp@ncbi.nlm.nih.gov` |
 | `archive_ena_followup_2026-11.txt` | `SAMEA114240991`, resolved by type-strain ANI after the first message | **sent 2026-11-07** via the ENA support form |
 | `archive_ncbi_followup_2026-11.txt` | `SAMN07581394`, `SAMN13812480`, same | **sent 2026-11-07** to `biosamplehelp@ncbi.nlm.nih.gov` |
+| `archive_ncbi_followup2_2026-11.txt` | `SAMN16077189`, `SAMN33797214`, `SAMN33797175`, all *Ochrobactrum teleogrylli* by type-strain ANI | **draft, not sent** — for `biosamplehelp@ncbi.nlm.nih.gov` |
 
 | To the submitters | Records | Submitter | Status |
 | --- | --- | --- | --- |
@@ -28,6 +29,8 @@ submitting group, and say "your records"; they are not interchangeable with the 
 | `single_prjna1183633.txt` | `SRR31357708` | Institute of Genetics and Developmental Biology | **sent 2026-11-07** |
 | `single_prjna1290416.txt` | `SRR35797377` | Shandong Center for Disease Control and Prevention | **sent 2026-11-07** — **not** a correction request |
 | `single_prjna945449.txt` | `SRR25828922` | NIAID | **sent 2026-11-07** |
+| `single_prjna945449_followup.txt` | `SRR25828924`, `SRR25828932` | NIAID | **draft, not sent** — a second letter to the same group |
+| `single_prjna662158.txt` | `SRR12605656` | University of Chinese Academy of Sciences | **draft, not sent** |
 
 `SRR24420454` (PRJNA966239) gets no message: its library holds a third of a *Brucella* genome at 0.5× and
 nothing else, so there is nothing to report beyond insufficient depth.
@@ -53,9 +56,20 @@ than assuming the recipient knows it.
   sketch-based tools report the run as not identified, and the message explains that rather than asking
   for anything.
 
-## Every letter here has been sent, and they are kept verbatim
+## Three drafts of 2026-11-13
 
-All fourteen went out on 2026-11-07: the five archive and GenBank letters first, then the nine
+`archive_ncbi_followup2_2026-11.txt`, `single_prjna945449_followup.txt` and `single_prjna662158.txt`
+cover the three read sets that `../unnamed_lineages.md` resolved to *Ochrobactrum teleogrylli*. They have
+**not been sent**, so unlike every other letter here they can still be edited. One choice in them is a
+judgement worth a second look before they go: they propose *O. teleogrylli* for all three, on the reading
+that it and *O. soli* are one species with *teleogrylli* the senior name. Nobody has published that
+synonymy, NCBI holds the two as separate taxa, and the two NIAID isolates are nearer the *O. soli* type
+strain (99.0% against 98.1%). Each letter says so and offers *O. soli* as the alternative. Once a draft
+is sent, mark it here with the date and route, and it becomes as fixed as the others.
+
+## Every letter sent so far is kept verbatim
+
+The first fourteen went out on 2026-11-07: the five archive and GenBank letters first, then the nine
 per-submitter ones. Three of the first five describe a "431-genome reference set", because the set was 431
 when they went and is 432 now; the nine that went later were corrected to 432 before they were sent. The
 earlier three are left exactly as sent, because that is what their recipients hold.

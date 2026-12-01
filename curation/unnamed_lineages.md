@@ -90,7 +90,10 @@ from never contained its type strain. All 126 GenBank assemblies under NCBI taxo
 | `SRR25828932` | `SAMN33797175` | PRJNA945449 | *B. anthropi* | 83.03% (ATCC 49188) | 98.14% | **98.95%** | *O. teleogrylli* |
 
 Neither deposited label survives: all three are 8 to 16 ANI points nearer these type strains than their
-own. Status: **to report**; nothing has been sent.
+own. Status: **to report**. Letters to both submitting groups and to the NCBI BioSample team are drafted
+in [`correspondence/`](correspondence/README.md) and have not been sent; the two-way ANI against every
+deposit of each type strain behind them is
+[`unnamed_lineages/teleogrylli_readsets_type_ani.tsv`](unnamed_lineages/teleogrylli_readsets_type_ani.tsv).
 
 *O. teleogrylli* and *O. soli* are one species by the same criterion — their type strains are **98.16%**
 apart, and the two deposits of the *teleogrylli* type (LCB8, CGMCC 1.13984) agree at 99.99%. LPSN, read on
@@ -420,6 +423,7 @@ that carries the BO1 label on a *suis*/*canis* genome.
 | `candidates_ani.tsv` | each candidate against every type strain and named genome of the panel, and every unnamed genome at 99% or above |
 | `lineage_matrix.tsv` | ANI and Mash distance, all against all, for 27 type strains and lineage representatives |
 | `teleogrylli_ani.tsv` | the three former *Ochrobactrum* runs and the set's three genomes of that species against the *Ochrobactrum* type strains |
+| `teleogrylli_readsets_type_ani.tsv` | the three runs against every deposit of the *O. teleogrylli*, *O. soli*, *B. haematophila* and *B. anthropi* type strains, in both directions: the evidence the letters quote |
 | `unnamed_references_vs_types.tsv` | the set's 25 unnamed former-*Ochrobactrum* references against the type strains, as they stood before any relabel |
 | `unnamed_references_two_way_ani.tsv` | the fourteen of those that clear 95% to a *Brucella* type strain, in both directions, with what was decided |
 | `make_candidates.py` | rebuilds the candidate list |

@@ -1,0 +1,67 @@
+Subject: Follow-up on PRJNA945449: two Brucella anthropi blood isolates that type as
+         Ochrobactrum teleogrylli (SRR25828924, SRR25828932)
+
+Dear colleagues,
+
+I wrote on 2026-11-07 about SRR25828922 in this project, which held no detectable
+Brucella. This is a separate matter in the same project: two further records whose
+organism is in the right part of the clade but carries the wrong species name. They
+were not in the first message because at the time we could not call them either way;
+we have since resolved them properly.
+
+    run          BioSample      strain       collected               deposited
+    SRR25828924  SAMN33797214   Colony-660   Siem Reap, 2022-08-16   Brucella anthropi
+    SRR25828932  SAMN33797175   Colony-588   Phnom Penh, 2022-09-01  Brucella anthropi
+
+    the sequence says, for both: Ochrobactrum teleogrylli
+
+Some context. The 2020 taxonomy moved the genus Ochrobactrum into Brucella, so
+B. anthropi is the former Ochrobactrum anthropi. Several Ochrobactrum species were
+described after that move, and two of them, O. teleogrylli and O. soli, have no
+Brucella name at all; NCBI files them under Ochrobactrum (taxon 2479765 for
+O. teleogrylli). An isolate of one of them is easily labelled B. anthropi, the
+best-known species of the group.
+
+We assembled both libraries with SKESA, to 5.17 and 5.43 Mb, and compared them by
+average nucleotide identity (fastANI) with the type strain of each candidate species,
+in both directions:
+
+    type strain                            Colony-660         Colony-588
+    O. soli BO-7                           99.05% / 99.07%    98.95% / 98.93%
+    O. teleogrylli CGMCC 1.13984           98.14% / 98.11%    98.14% / 98.20%
+    O. teleogrylli LCB8 (same strain)      98.12% / 98.12%    98.20% / 98.16%
+    B. anthropi ATCC 49188, two deposits   82.9-83.1%         83.0-83.1%
+    B. anthropi NCTC 12168                 83.10% / 83.02%    83.12% / 83.15%
+
+Every deposit of the B. anthropi type strain sits near 83%, far under the 95% that is
+the usual boundary for a species, so this is not a near miss on the deposited name.
+Both isolates clear 95% against O. teleogrylli and O. soli. They are 99.1% ANI from
+each other: two strains of one species, which fits two isolates collected at two sites
+a fortnight apart.
+
+Why we propose O. teleogrylli although your isolates are nearer the O. soli type
+strain. The two type strains are 98.16% ANI to each other, so by the same criterion
+they are one species, and O. teleogrylli (Hu et al., IJSEM 2020) was validly published
+before O. soli (effectively published in 2020, validated in 2024), which gives it
+priority. Nobody has published that synonymy; it is our reading of the type strains.
+If you would rather follow NCBI's taxonomy as it stands, which keeps the two separate,
+O. soli is the closer name. Either is defensible. B. anthropi is not.
+
+Because these are blood isolates from hospitalised patients, the name on the record is
+the one anyone searching the archive for clinical B. anthropi will find, which is why
+I think it is worth the correction.
+
+If you would like the records corrected, BioSample organism changes are handled by NCBI
+at biosamplehelp@ncbi.nlm.nih.gov, quoting the accessions, the current name and the
+proposed one. We are writing to them about these as well, so they may contact you; we
+are glad to send them anything further.
+
+If you disagree with the reading I would genuinely like to know. The isolate outranks
+the sequence, and the sequence outranks our reading of it.
+
+The evidence is public at https://github.com/duceppemo/BrucellaID under curation/,
+including the per-type-strain figures above. Happy to send the assemblies.
+
+Marc-Olivier Duceppe
+Canadian Food Inspection Agency
+marc-olivier.duceppe@inspection.gc.ca
